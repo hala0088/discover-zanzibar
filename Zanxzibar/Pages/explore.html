@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#092f3b">
+<title>Explore Zanzibar — Discover Zanzibar</title>
+<link rel="stylesheet" href="../css/style.css?v=35">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<div class="announcement">✳ &nbsp; KARIBU ZANZIBAR — THE ISLAND IS CALLING &nbsp; ✳</div>
+<header class="header">
+<a class="logo" href="index.html"><span class="logo-symbol">✳</span> DISCOVER<span class="logo-light">ZANZIBAR</span></a>
+<nav id="primary-nav" aria-label="Primary navigation">
+<a href="index.html">HOME</a>
+<a href="explore.html" aria-current="page">EXPLORE</a>
+<a href="about.html">ABOUT</a>
+<a href="my-journey.html">MY JOURNEY</a>
+<a href="my-places.html">MY PLACES</a>
+<a href="contact.html">CONTACT</a>
+</nav>
+<button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">☰</button>
+</header>
+<main id="main-content" tabindex="-1">
+<section class="page-hero" style="--page-image:url('../media/images/nungwi-beach.jpg')">
+<div><p class="kicker">— YOUR ISLAND. YOUR ADVENTURE.</p><h1>Explore<br><i>Zanzibar.</i></h1></div>
+</section>
+<section class="page-content" aria-labelledby="attractions-title">
+<div class="section-top attraction-section-heading">
+<div><p class="eyebrow">BEACHES · HISTORY · NATURE · CULTURE</p><h2 id="attractions-title">Find your island<br><i>adventure.</i></h2></div>
+</div>
+<div class="attraction-controls">
+<div class="attraction-search">
+<label for="attraction-search">SEARCH ATTRACTIONS</label>
+<input id="attraction-search" type="search" placeholder="Try Stone Town or beach" autocomplete="off">
+</div>
+<fieldset class="attraction-filters">
+<legend>FILTER BY CATEGORY</legend>
+<button class="attraction-filter is-selected" type="button" data-attraction-filter="all" aria-pressed="true">ALL</button>
+<button class="attraction-filter" type="button" data-attraction-filter="beach" aria-pressed="false">BEACHES</button>
+<button class="attraction-filter" type="button" data-attraction-filter="history" aria-pressed="false">HISTORY</button>
+<button class="attraction-filter" type="button" data-attraction-filter="nature" aria-pressed="false">NATURE</button>
+<button class="attraction-filter" type="button" data-attraction-filter="culture" aria-pressed="false">CULTURE</button>
+</fieldset>
+</div>
+<p class="attraction-results-count" id="attraction-results-count" role="status" aria-live="polite"></p>
+<div class="attraction-listing-grid" id="attraction-listing" aria-label="Zanzibar attractions"></div>
+<p class="no-attractions-found" id="no-attractions-found" hidden>No attractions match your search. Try another word or category.</p>
+<p class="favorites-status" data-favorites-status role="status" aria-live="polite"></p>
+</section>
+</main>
+<footer>
+<a class="logo footer-logo" href="index.html"><span class="logo-symbol">✳</span> DISCOVER<span class="logo-light">ZANZIBAR</span></a>
+<span>YOUR ISLAND. YOUR ADVENTURE.</span>
+<span>TRAVEL CURIOUS. TRAVEL KIND.</span>
+</footer>
+<script src="../js/script.js?v=26"></script>
+</body>
+</html>
